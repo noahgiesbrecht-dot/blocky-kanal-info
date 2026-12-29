@@ -8,19 +8,20 @@
 </head>
 <body>
 <h1>Privacy policy</h1>
-<p>Last updated: 27 December 2026</p>
-<p>Blocky Kanal is a private tool used only by its owner, with the owner's own YouTube channel. It uses YouTube API Services.</p>
+<p>Last updated: 28 December 2026</p>
+<p>Blocky Kanal is a private tool used only by its owner, with the owner's own YouTube channel and TikTok account. It uses YouTube API Services and the TikTok Content Posting API.</p>
 <h2>What it accesses</h2>
 <ul>
 <li>Permission to upload videos, including title, description, thumbnail and publishing time.</li>
 <li>Read access to the owner's YouTube account, to check the status and the view, like and comment counts of videos and to avoid duplicate uploads.</li>
+<li>Permission to send videos as drafts to the owner's TikTok account, the account's display name, and the status of those drafts. The owner posts them manually in the TikTok app.</li>
 </ul>
 <h2>What it stores</h2>
-<p>The access token is stored encrypted as a GitHub Actions secret. Video IDs, publishing times, status and the view, like and comment counts are stored in a private GitHub repository.</p>
+<p>The access data for YouTube and TikTok is stored encrypted, as GitHub Actions secrets and, for the renewed TikTok token, as an encrypted file in a private GitHub repository. Video IDs, publishing times, status and the view, like and comment counts are stored in a private GitHub repository.</p>
 <h2>Sharing</h2>
-<p>Data from the Google account is not sold, not used for advertising and not shared with other people. It is processed only by Google/YouTube, by GitHub, which runs the tool, and by Claude (Anthropic), which can read the private repository to produce the videos but does not receive the access token.</p>
+<p>Data from the Google and TikTok accounts is not sold, not used for advertising and not shared with other people. It is processed only by Google/YouTube, by TikTok, by GitHub, which runs the tool, and by Claude (Anthropic), which can read the private repository to produce the videos but does not receive the access token.</p>
 <h2>Removing access</h2>
-<p>Access can be withdrawn at any time in the <a href="https://myaccount.google.com/connections">Google Account settings</a>. Stored data can be deleted by deleting the repository.</p>
+<p>Access can be withdrawn at any time in the <a href="https://myaccount.google.com/connections">Google Account settings</a> and in the TikTok app under app permissions. Stored data can be deleted by deleting the repository.</p>
 <p>See also the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <h2>Contact</h2>
 <p>Through the GitHub profile that hosts this page.</p>
